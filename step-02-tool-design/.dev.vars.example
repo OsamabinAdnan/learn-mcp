@@ -1,0 +1,2 @@
+# No secrets are needed for step 02 (notes are stored in Workers KV)
+# Auth secrets will be added in step 04
